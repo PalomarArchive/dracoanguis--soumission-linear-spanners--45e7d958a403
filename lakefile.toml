@@ -1,0 +1,28 @@
+name = "soumission-linear-spanners"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Challenge", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+weak.linter.style.emptyline=false
+
+# The library, at a tagged release: the proof lives there, not in this repository. Mathlib and
+# the other dependencies come with it, at the revisions of its manifest.
+[[require]]
+name = "temporal-graph"
+git = "https://gitlab.unige.ch/tgl/temporal-graphs.git"
+rev = "alpha-0.2.0"
+
+# Palomar submission: the statement of record (Mathlib-only imports) and its proof.
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

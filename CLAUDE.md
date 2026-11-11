@@ -14,8 +14,11 @@ d'en créer une nouvelle. Règle : **un dépôt de soumission par résultat**, d
 
 ## Dépendance à la bibliothèque
 
-- `lakefile.toml` requiert `temporal-graph` depuis `https://gitlab.unige.ch/tgl/temporal-graphs.git`
-  au tag `alpha-0.2.0` (dépôt public, lisible sans authentification). Mathlib et les autres
+- `lakefile.toml` requiert `temporal-graph` depuis le miroir GitHub
+  `https://github.com/dracoanguis/temporal-graphs`, épinglé sur le SHA complet du tag `alpha-0.2.0`
+  (`695c4a96…`) : Palomar n'accepte que des dépendances GitHub épinglées sur un SHA complet. Le
+  tag lui-même est sur GitLab (`tgl/temporal-graphs`) ; le commit est sur GitHub via la branche
+  `nlogn-spanner-dismountability-submission`, qui le contient. Mathlib et les autres
   dépendances viennent du manifeste de la bibliothèque (`inherited: true`).
 - Changer de version : modifier le `rev`, puis mettre à jour l'entrée `«temporal-graph»` de
   `lake-manifest.json` (le nom porte des guillemets français : un nom à tiret doit s'écrire ainsi)

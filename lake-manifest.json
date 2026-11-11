@@ -3,14 +3,14 @@
  "packagesDir": ".lake/packages",
  "packages": [
   {
-   "url": "https://gitlab.unige.ch/tgl/temporal-graphs.git",
+   "url": "https://github.com/dracoanguis/temporal-graphs",
    "type": "git",
    "subDir": null,
    "scope": "",
    "rev": "695c4a96f09640b357f2460cf1d4d970c0549dfe",
    "name": "«temporal-graph»",
    "manifestFile": "lake-manifest.json",
-   "inputRev": "alpha-0.2.0",
+   "inputRev": "695c4a96f09640b357f2460cf1d4d970c0549dfe",
    "inherited": false,
    "configFile": "lakefile.toml"
   },

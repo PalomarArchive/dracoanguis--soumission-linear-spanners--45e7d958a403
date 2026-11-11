@@ -7,7 +7,9 @@ at most `7n` edges, hence of size `O(n)`.
 
 It contains only the statement and the bridge to the proof. The proof itself is in the
 [temporal-graphs](https://gitlab.unige.ch/tgl/temporal-graphs) library (Lean 4 and Mathlib),
-which [`lakefile.toml`](lakefile.toml) requires at the tagged release `alpha-0.2.0`; Mathlib and
+which [`lakefile.toml`](lakefile.toml) requires at its release `alpha-0.2.0`, through the GitHub
+mirror [dracoanguis/temporal-graphs](https://github.com/dracoanguis/temporal-graphs) and the full
+commit SHA of that release (`695c4a9`); Mathlib and
 the other dependencies come with it, at the revisions of its manifest. The work is part of the
 master's thesis of Ethan Bargaud-Arm (Université de Genève), supervised by Arnaud Casteigts and
 Karine Altisen.

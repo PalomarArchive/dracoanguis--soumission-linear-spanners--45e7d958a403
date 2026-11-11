@@ -15,7 +15,8 @@ project:
     simple and extended stars. The compared statements give the explicit bound 7n and the
     asymptotic O(n) form with a bound function chosen uniformly for all cliques. They use the same
     definitions as the registered O(n log n) entry. The proof is in the temporal-graphs library
-    (gitlab.unige.ch/tgl/temporal-graphs, release alpha-0.2.0), on which this repository depends
+    (gitlab.unige.ch/tgl/temporal-graphs, release alpha-0.2.0, commit 695c4a9, mirrored at
+    github.com/dracoanguis/temporal-graphs), on which this repository depends
     through its lakefile; this repository contains only the statement and the bridge to the
     library. The work is supervised
     by Arnaud Casteigts and Karine Altisen.

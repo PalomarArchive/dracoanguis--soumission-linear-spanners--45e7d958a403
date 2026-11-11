@@ -11,12 +11,14 @@ weak.linter.mathlibStandardSet = true
 maxSynthPendingDepth = 3
 weak.linter.style.emptyline=false
 
-# The library, at a tagged release: the proof lives there, not in this repository. Mathlib and
-# the other dependencies come with it, at the revisions of its manifest.
+# The library, at its release alpha-0.2.0: the proof lives there, not in this repository. Mathlib
+# and the other dependencies come with it, at the revisions of its manifest. Palomar accepts only
+# GitHub dependencies pinned to a full commit SHA: hence the GitHub mirror and the commit of the
+# tag (the tag itself is on GitLab, gitlab.unige.ch/tgl/temporal-graphs).
 [[require]]
 name = "temporal-graph"
-git = "https://gitlab.unige.ch/tgl/temporal-graphs.git"
-rev = "alpha-0.2.0"
+git = "https://github.com/dracoanguis/temporal-graphs"
+rev = "695c4a96f09640b357f2460cf1d4d970c0549dfe"
 
 # Palomar submission: the statement of record (Mathlib-only imports) and its proof.
 [[lean_lib]]

@@ -10,9 +10,9 @@ public import TemporalGraph.LinearSpanner.Clique
 /-!
 # Proved solution
 
-Comparator matches the identically named declarations of `Challenge.lean`. This file repeats
-verbatim its three definitions (`IsLocallyInjective`, `Journey`, `IsTemporalSpanner`) and proves
-its two theorems from the `TemporalGraph` library.
+Comparator matches the identically named declarations of `LinearSpanners/Challenge.lean`. This
+file repeats verbatim its three definitions (`IsLocallyInjective`, `Journey`, `IsTemporalSpanner`)
+and proves its two theorems from the `TemporalGraph` library.
 
 The statement of record describes a temporal clique by a labelling `lab : Sym2 V → ℕ` of the
 edges of the complete graph on a finite type `V`, locally injective, with non-strict journeys

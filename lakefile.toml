@@ -1,7 +1,7 @@
 name = "soumission-linear-spanners"
 version = "0.1.0"
 keywords = ["math"]
-defaultTargets = ["Challenge", "Solution"]
+defaultTargets = ["LinearSpannersChallenge", "LinearSpannersSolution"]
 
 [leanOptions]
 pp.unicode.fun = true # pretty-prints `fun a ↦ b`
@@ -24,11 +24,13 @@ name = "temporal-graph"
 git = "https://github.com/dracoanguis/temporal-graphs"
 rev = "6f15fa354f8fc0abf343fb7cd78c7273558a5d39"
 
-# Palomar submission: the statement of record (Mathlib-only imports) and its proof.
+# Palomar submission: the statement of record (Mathlib-only imports) and its proof. They live under
+# `LinearSpanners/`: the dependency temporal-graph (its Palomar branch) has its own `Challenge` and
+# `Solution` at its top level, where Palomar would also look for these modules' sources.
 [[lean_lib]]
-name = "Challenge"
-roots = ["Challenge"]
+name = "LinearSpannersChallenge"
+roots = ["LinearSpanners.Challenge"]
 
 [[lean_lib]]
-name = "Solution"
-roots = ["Solution"]
+name = "LinearSpannersSolution"
+roots = ["LinearSpanners.Solution"]

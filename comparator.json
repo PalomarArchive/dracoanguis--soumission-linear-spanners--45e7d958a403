@@ -1,6 +1,6 @@
 {
-  "challenge_module": "Challenge",
-  "solution_module": "Solution",
+  "challenge_module": "LinearSpanners.Challenge",
+  "solution_module": "LinearSpanners.Solution",
   "theorem_names": [
     "TemporalCliqueSpanners.exists_isTemporalSpanner_card_le_seven_mul",
     "TemporalCliqueSpanners.exists_isBigO_isTemporalSpanner_linear"

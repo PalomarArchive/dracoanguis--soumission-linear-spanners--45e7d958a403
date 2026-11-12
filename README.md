@@ -18,7 +18,8 @@ Karine Altisen.
 
 ## Files
 
-- [`Challenge.lean`](Challenge.lean): the statement of record. It imports Mathlib only and
+- [`LinearSpanners/Challenge.lean`](LinearSpanners/Challenge.lean) (module
+  `LinearSpanners.Challenge`): the statement of record. It imports Mathlib only and
   describes a temporal clique by a labelling `lab : Sym2 V → ℕ` of the edges of the complete graph
   on a finite type `V`, locally injective (two edges sharing an endpoint have distinct labels),
   with journeys of non-decreasing labels and spanners given as finite sets of edges. On these
@@ -27,13 +28,17 @@ Karine Altisen.
   - `TemporalCliqueSpanners.exists_isTemporalSpanner_card_le_seven_mul`: at most `7n` edges;
   - `TemporalCliqueSpanners.exists_isBigO_isTemporalSpanner_linear`: the `O(n)` form, with one
     bound function for all temporal cliques.
-- [`Solution.lean`](Solution.lean): repeats the definitions of the Challenge verbatim and proves
+- [`LinearSpanners/Solution.lean`](LinearSpanners/Solution.lean) (module
+  `LinearSpanners.Solution`): repeats the definitions of the Challenge verbatim and proves
   both theorems from the library (`Subgraph.exists_isSpannerOf_ncard_le_seven_mul`,
   `Subgraph.exists_isBigO_isSpannerOf_linear`): the labelling defines a temporal graph whose
   clique has a spanner, whose edges form the required set and whose walks are journeys.
 - [`comparator.json`](comparator.json): the compared theorems and the permitted axioms
   (`propext`, `Quot.sound`, `Classical.choice`).
 - [`formalization.yaml`](formalization.yaml): sources, provenance, use of AI and review.
+
+Both modules live under `LinearSpanners/` because the library at the pinned commit has its own
+`Challenge` and `Solution` (those of the `O(n log n)` entry) at its top level.
 
 The definitions of the Challenge are those of the `O(n log n)` entry
 [`PALOMAR-2026-10-23-000009`](https://palomar-registry.org/entry?id=PALOMAR-2026-10-23-000009&version=1),

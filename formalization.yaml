@@ -183,12 +183,12 @@ alignment:
   statements:
     - source: "Baligács 2026, Theorem 2"
       lean: "TemporalCliqueSpanners.exists_isTemporalSpanner_card_le_seven_mul"
-      module: "Challenge"
+      module: "LinearSpanners.Challenge"
       status: "proved"
       note: "Explicit bound 7n."
     - source: "Baligács 2026, Theorem 2"
       lean: "TemporalCliqueSpanners.exists_isBigO_isTemporalSpanner_linear"
-      module: "Challenge"
+      module: "LinearSpanners.Challenge"
       status: "proved"
       note: "O(n), with the bound function chosen uniformly."
 

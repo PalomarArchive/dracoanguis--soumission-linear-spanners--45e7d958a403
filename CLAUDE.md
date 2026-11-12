@@ -1,9 +1,9 @@
 # soumission-linear-spanners
 
 Soumission Palomar du théorème de Baligács 2026 (spanners à au plus `7n` arêtes dans les cliques
-temporelles). **Ce dépôt ne contient pas la preuve** : seulement `Challenge.lean` (énoncé de
-référence, imports Mathlib seuls), `Solution.lean` (définitions recopiées à l'identique et pont
-vers la bibliothèque), `comparator.json` et `formalization.yaml`.
+temporelles). **Ce dépôt ne contient pas la preuve** : seulement `LinearSpanners/Challenge.lean`
+(énoncé de référence, imports Mathlib seuls), `LinearSpanners/Solution.lean` (définitions
+recopiées à l'identique et pont vers la bibliothèque), `comparator.json` et `formalization.yaml`.
 
 ## Pourquoi un dépôt séparé
 
@@ -46,6 +46,11 @@ paquets partagés. Mesuré le 2026-11-11 : `lake build` sans aucune compilation 
   namespace `TemporalCliqueSpanners`) restent identiques octet pour octet à celles de l'entrée
   `O(n log n)`, et `Solution.lean` les recopie à l'identique.
 - Tout fichier `.lean` est un module (`module`, `public import`, `@[expose] public section`).
+- **Pas de nom de premier niveau partagé avec une dépendance** (refus Palomar du 2026-11-12) : la
+  bibliothèque à `6f15fa3` a ses propres `Challenge.lean`/`Solution.lean` à la racine, là où
+  Palomar chercherait les sources. D'où les modules `LinearSpanners.Challenge` et
+  `LinearSpanners.Solution` (bibliothèques Lake `LinearSpannersChallenge`/`LinearSpannersSolution`),
+  référencés dans `comparator.json` et dans `alignment` de `formalization.yaml`.
 - Vérification finale : `lake build`, puis `lake comparator --paranoid` (sous macOS, avec
   `--inadvisably-no-sandbox`, faute de `bwrap`), et validation de `formalization.yaml` :
   `uvx check-jsonschema --schemafile https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json formalization.yaml`.

@@ -11,14 +11,18 @@ weak.linter.mathlibStandardSet = true
 maxSynthPendingDepth = 3
 weak.linter.style.emptyline=false
 
-# The library, at its release alpha-0.2.0: the proof lives there, not in this repository. Mathlib
-# and the other dependencies come with it, at the revisions of its manifest. Palomar accepts only
-# GitHub dependencies pinned to a full commit SHA: hence the GitHub mirror and the commit of the
-# tag (the tag itself is on GitLab, gitlab.unige.ch/tgl/temporal-graphs).
+# The library, the substantive formalization of this thin wrapper (see formalization.yaml): the
+# proof lives there, not in this repository. Mathlib and the other dependencies come with it, at
+# the revisions of its manifest. Palomar accepts only GitHub dependencies pinned to a full commit
+# SHA, and checks the substantive repository at that commit like the submitted one (every `.lean`
+# file a module, among others). Hence commit 6f15fa3 of the branch
+# nlogn-spanner-dismountability-submission of the GitHub mirror: release alpha-0.2.0 of the
+# library (tag on gitlab.unige.ch/tgl/temporal-graphs), with a module root and without the Verso
+# blueprint, whose chapters are not modules.
 [[require]]
 name = "temporal-graph"
 git = "https://github.com/dracoanguis/temporal-graphs"
-rev = "695c4a96f09640b357f2460cf1d4d970c0549dfe"
+rev = "6f15fa354f8fc0abf343fb7cd78c7273558a5d39"
 
 # Palomar submission: the statement of record (Mathlib-only imports) and its proof.
 [[lean_lib]]

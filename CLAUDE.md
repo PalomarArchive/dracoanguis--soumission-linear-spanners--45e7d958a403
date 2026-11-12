@@ -14,11 +14,17 @@ d'en créer une nouvelle. Règle : **un dépôt de soumission par résultat**, d
 
 ## Dépendance à la bibliothèque
 
-- `lakefile.toml` requiert `temporal-graph` depuis le miroir GitHub
-  `https://github.com/dracoanguis/temporal-graphs`, épinglé sur le SHA complet du tag `alpha-0.2.0`
-  (`695c4a96…`) : Palomar n'accepte que des dépendances GitHub épinglées sur un SHA complet. Le
-  tag lui-même est sur GitLab (`tgl/temporal-graphs`) ; le commit est sur GitHub via la branche
-  `nlogn-spanner-dismountability-submission`, qui le contient. Mathlib et les autres
+- **Thin wrapper** (exigé par Palomar, 2026-11-12) : `formalization.yaml` déclare
+  `repository.role: thin-wrapper` et `repository.substantive_formalization` =
+  `dracoanguis/temporal-graphs` au SHA complet `6f15fa35…`. Le dépôt substantiel subit les mêmes
+  contrôles que le dépôt soumis (tout `.lean` en module, etc.) : d'où ce commit de la branche
+  `nlogn-spanner-dismountability-submission` (`alpha-0.2.0` avec racine en module et sans
+  blueprint Verso), et non `695c4a9` (`main`), dont la racine et le blueprint ne sont pas des
+  modules. Le soumetteur doit être auteur ou mainteneur responsable de la bibliothèque.
+- `lakefile.toml` requiert `temporal-graph` depuis le miroir GitHub au même SHA `6f15fa35…`
+  (Palomar n'accepte que des dépendances GitHub épinglées sur un SHA complet ; les tags sont sur
+  GitLab `tgl/temporal-graphs`). Garder ce `rev`, l'entrée du manifeste et la `revision` du YAML
+  identiques. Mathlib et les autres
   dépendances viennent du manifeste de la bibliothèque (`inherited: true`).
 - Changer de version : modifier le `rev`, puis mettre à jour l'entrée `«temporal-graph»` de
   `lake-manifest.json` (le nom porte des guillemets français : un nom à tiret doit s'écrire ainsi)

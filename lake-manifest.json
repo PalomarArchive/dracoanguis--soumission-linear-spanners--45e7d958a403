@@ -7,10 +7,10 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "695c4a96f09640b357f2460cf1d4d970c0549dfe",
+   "rev": "6f15fa354f8fc0abf343fb7cd78c7273558a5d39",
    "name": "«temporal-graph»",
    "manifestFile": "lake-manifest.json",
-   "inputRev": "695c4a96f09640b357f2460cf1d4d970c0549dfe",
+   "inputRev": "6f15fa354f8fc0abf343fb7cd78c7273558a5d39",
    "inherited": false,
    "configFile": "lakefile.toml"
   },
